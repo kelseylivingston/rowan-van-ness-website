@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Rev. Rowan Van Ness</title>
+  <meta name="description" content="Biography, family and life course, theology, and resume for Rev. Rowan Van Ness.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg-ivory: #FAF8F5;
+      --surface-coral: #F7E8E3;
+      --text-charcoal: #1F2937;
+      --accent-sage: #2F5244;
+      --accent-sage-hover: #223D32;
+      --border-terracotta: #C46856;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--text-charcoal);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 1.125rem;
+      font-weight: 450;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    h1, h2, h3, .font-serif-editorial {
+      font-family: 'Newsreader', Georgia, serif;
+      color: var(--text-charcoal);
+    }
+
+    .prose-width { max-width: 65ch; }
+    .surface-card {
+      background-color: var(--surface-coral);
+      border: 1px solid rgba(196, 104, 86, 0.35);
+    }
+    .divider-terracotta { border-color: rgba(196, 104, 86, 0.45); }
+    .link-sage {
+      color: var(--accent-sage);
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+      text-decoration-thickness: 1.5px;
+    }
+    .link-sage:hover { color: var(--accent-sage-hover); text-decoration-thickness: 2px; }
+    .arch-window {
+      border-top-left-radius: 9999px;
+      border-top-right-radius: 9999px;
+      border-bottom-left-radius: 1rem;
+      border-bottom-right-radius: 1rem;
+      border: 2px solid rgba(196, 104, 86, 0.55);
+      background-color: var(--surface-coral);
+      overflow: hidden;
+    }
+    .placeholder-box {
+      background-color: var(--surface-coral);
+      border: 1.5px dashed var(--border-terracotta);
+      border-radius: 1rem;
+      padding: 1.25rem 1.5rem;
+    }
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background-color: var(--accent-sage); color: #FFFFFF;
+      padding: 0.75rem 1.25rem; z-index: 50; font-weight: 600;
+      border-radius: 0 0 0.5rem 0;
+    }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--accent-sage); outline-offset: 3px; border-radius: 0.25rem;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="border-b divider-terracotta bg-[#FAF8F5]">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
+      <a href="index.html" class="font-serif-editorial text-2xl sm:text-[1.75rem] font-medium tracking-tight text-[#1F2937] no-underline whitespace-nowrap">
+        Rowan Van Ness
+      </a>
+      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#2F5244] text-[#2F5244] font-semibold text-base">
+        Menu
+      </button>
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6 lg:gap-7 text-[1.05rem]">
+        <a href="index.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Home</a>
+        <a href="about.html" aria-current="page" class="font-semibold text-[#2F5244] underline decoration-2 underline-offset-8">About</a>
+        <a href="uu-universe.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">In the UU Universe</a>
+        <a href="sermons.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Sermons</a>
+        <a href="ministry.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Ministry</a>
+        <a href="contact.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Contact</a>
+      </nav>
+    </div>
+    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#F7E8E3] px-5 py-4">
+      <ul class="flex flex-col gap-3 text-lg">
+        <li><a href="index.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Home</a></li>
+        <li><a href="about.html" aria-current="page" class="block py-1 font-semibold text-[#2F5244] underline underline-offset-4">About</a></li>
+        <li><a href="uu-universe.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">In the UU Universe</a></li>
+        <li><a href="sermons.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Sermons</a></li>
+        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Ministry</a></li>
+        <li><a href="contact.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-5 sm:px-8 py-10 lg:py-12">
+    <header class="mb-10 pb-6 border-b divider-terracotta">
+      <h1 class="text-3xl sm:text-4xl lg:text-[2.65rem] font-medium mb-4">About</h1>
+      <nav aria-label="About page sections" class="flex flex-wrap gap-x-6 gap-y-2 text-base">
+        <a href="#family-life-course" class="link-sage font-medium">Family &amp; Life Course</a>
+        <a href="#theology" class="link-sage font-medium">Theology</a>
+        <a href="#resume" class="link-sage font-medium">Resume</a>
+      </nav>
+    </header>
+
+    <section id="family-life-course" aria-labelledby="family-heading" class="pb-12 mb-12 border-b divider-terracotta">
+      <h2 id="family-heading" class="text-2xl sm:text-3xl font-medium mb-6">Family &amp; Life Course</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div class="lg:col-span-7 prose-width space-y-5">
+          <p>
+            Rowan is someone who likes questions. She has been drawn to ministry and to Unitarian Universalism because of the space to ask questions, to not need to get to the answer right way, the connection she’s found in wondering alongside people. Rowan approaches ministry through questions; “what is our next step to take together?” “Who knows more about this?” “What can we do now?” “What if…?” And lots of “Why?’s”. She is curious and collaborative and able to hold uncertainty.
+          </p>
+          <p>
+            I grew up attending the Edmonds UU church in Edmonds Washington with my parents and older brother. We would go to services in the fall, Ski in the winters, garden in the spring, take the summer off and try again the next fall. My parents are still active in the congregation. And I appreciate the the values and connections this grounding that UU tradition has given me.
+          </p>
+          <p>
+            I moved to the East Coast to attend Smith College. After college I got an Americorps job and was looking for a place to live in Lowell MA, my mom suggested that I reach out to the UU congregation nearby and I was amazed by the welcome and generosity I was shown; and I found housing.
+          </p>
+          <p>
+            I am married to Caitlyn Tengwall, a Clinical Social worker. We have two children Seneca almost 5 years old and Maren 1 year old. My family life brings we lost of joy; as we explore, camp, craft, and read, and read more together as a family.
+          </p>
+
+          <div class="placeholder-box mt-6">
+            <p class="text-base font-medium text-[#1F2937]">
+              [Rowan to unify into consistent first-person voice, fix minor typos, and update children's ages if desired]
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-6 items-center lg:items-end">
+          <figure class="w-full max-w-sm">
+            <div class="arch-window aspect-[4/4]">
+              <img
+                src="images/about/professional family portiat.jpg"
+                alt="Family portrait of Rev. Rowan Van Ness, Caitlyn Tengwall, Seneca, and Maren"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              >
+              <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center text-sm text-[#1F2937]">
+                <span class="font-semibold mb-1">Primary Photo</span>
+                <span>About Me folder:<br>professional family portiat</span>
+              </div>
+            </div>
+          </figure>
+
+          <div class="grid grid-cols-2 gap-4 w-full max-w-sm">
+            <figure class="rounded-2xl overflow-hidden border border-[#C46856]/40 bg-[#F7E8E3] aspect-square">
+              <img
+                src="images/about/Kid rowan at EUUC.JPG"
+                alt="Rowan as a child at Edmonds Unitarian Universalist Church"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              >
+              <div class="hidden w-full h-full flex-col items-center justify-center p-3 text-center text-xs text-[#1F2937]">
+                <span>About Me folder:<br>Kid rowan at EUUC.JPG</span>
+              </div>
+            </figure>
+            <figure class="rounded-2xl overflow-hidden border border-[#C46856]/40 bg-[#F7E8E3] aspect-square">
+              <img
+                src="images/about/laying on of hands- ordination.JPG"
+                alt="Laying on of hands during Rev. Rowan Van Ness's ordination"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              >
+              <div class="hidden w-full h-full flex-col items-center justify-center p-3 text-center text-xs text-[#1F2937]">
+                <span>About Me folder:<br>laying on of hands- ordination.JPG</span>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="theology" aria-labelledby="theology-heading" class="pb-12 mb-12 border-b divider-terracotta">
+      <h2 id="theology-heading" class="text-2xl sm:text-3xl font-medium mb-6">Theology</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div class="lg:col-span-7 prose-width space-y-5">
+          <p>
+            I believe in the inherent worth and dignity of each person, and that we need each other—no one person can do everything. We are interdependent, and our actions impact one another. I find hope and inspiration in the natural world—the sprouting of a seedling, the return of spring, and in the sweet smell of the woods in summer. I find myself and others in wisdom stories from many traditions and through making meaning of everyday experiences. While the language of God works for me, I know it doesn’t work for everyone. Every person brings their own theologies and life experiences to their congregations. I don’t expect everyone to feel comfortable in every worship service or congregational experience. I think it’s important for everyone to have times that they are comfortable in services and times when they can appreciate that the service is nourishing someone else in the community, even if it’s not a good fit for themselves—that is where some of our learning and stretching happens.
+          </p>
+          <p>
+            I appreciate the value of pluralism in our congregations. I anticipate that some of us may belong to more than one religious community, and that those experiences deepen and enrich our UU congregations.
+          </p>
+
+          <div class="placeholder-box mt-6">
+            <p class="text-sm font-semibold uppercase tracking-wide text-[#2F5244] mb-2">
+              Placeholder — Additional Theological Reflections
+            </p>
+            <p class="mb-3">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base font-medium text-[#1F2937]">
+              [Rowan to add any additional theological reflections or closing paragraph]
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <figure class="w-full max-w-sm">
+            <div class="arch-window aspect-[4/5]">
+              <img
+                src="images/home/Chalice-ordination.JPG"
+                alt="Lit chalice at Rev. Rowan Van Ness's ordination"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              >
+              <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center text-sm text-[#1F2937]">
+                <span class="font-semibold mb-1">Supporting Photo</span>
+                <span>Home Page folder:<br>Chalice-ordination.JPG</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" aria-labelledby="resume-heading" class="prose-width">
+      <h2 id="resume-heading" class="text-2xl sm:text-3xl font-medium mb-6">Resume</h2>
+      <div class="placeholder-box">
+        <p class="text-sm font-semibold uppercase tracking-wide text-[#2F5244] mb-2">
+          Placeholder — Ministerial Resume / CV
+        </p>
+        <p class="mb-3">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+        <p class="text-base font-medium text-[#1F2937]">
+          [Rowan to provide ministerial resume/CV narrative summary and/or link to downloadable Ministerial Record / Resume PDF]
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t divider-terracotta bg-[#FAF8F5] mt-auto">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-base">
+      <div>
+        <p class="font-serif-editorial text-lg font-medium">Rev. Rowan Van Ness (she/her/hers)</p>
+        <p class="text-[0.98rem]">
+          <a href="mailto:rvanness@uuma.org" class="link-sage font-medium">rvanness@uuma.org</a>
+        </p>
+      </div>
+      <nav aria-label="Footer navigation" class="flex flex-wrap gap-x-5 gap-y-2 text-[0.98rem]">
+        <a href="index.html" class="link-sage">Home</a>
+        <a href="about.html" class="link-sage">About</a>
+        <a href="uu-universe.html" class="link-sage">In the UU Universe</a>
+        <a href="sermons.html" class="link-sage">Sermons</a>
+        <a href="ministry.html" class="link-sage">Ministry</a>
+        <a href="contact.html" class="link-sage">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        menu.classList.toggle('hidden');
+      });
+    })();
+  </script>
+</body>
+</html>

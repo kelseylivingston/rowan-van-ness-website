@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sermons | Rev. Rowan Van Ness</title>
+  <meta name="description" content="Worship philosophy and video sermon recordings by Rev. Rowan Van Ness.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg-ivory: #FAF8F5;
+      --surface-coral: #F7E8E3;
+      --text-charcoal: #1F2937;
+      --accent-sage: #2F5244;
+      --accent-sage-hover: #223D32;
+      --border-terracotta: #C46856;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--text-charcoal);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 1.125rem;
+      font-weight: 450;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    h1, h2, h3, .font-serif-editorial {
+      font-family: 'Newsreader', Georgia, serif;
+      color: var(--text-charcoal);
+    }
+
+    .prose-width { max-width: 65ch; }
+    .surface-card {
+      background-color: var(--surface-coral);
+      border: 1px solid rgba(196, 104, 86, 0.35);
+    }
+    .divider-terracotta { border-color: rgba(196, 104, 86, 0.45); }
+    .link-sage {
+      color: var(--accent-sage);
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+      text-decoration-thickness: 1.5px;
+    }
+    .link-sage:hover { color: var(--accent-sage-hover); text-decoration-thickness: 2px; }
+    .arch-window {
+      border-top-left-radius: 9999px;
+      border-top-right-radius: 9999px;
+      border-bottom-left-radius: 1rem;
+      border-bottom-right-radius: 1rem;
+      border: 2px solid rgba(196, 104, 86, 0.55);
+      background-color: var(--surface-coral);
+      overflow: hidden;
+    }
+    .placeholder-box {
+      background-color: var(--surface-coral);
+      border: 1.5px dashed var(--border-terracotta);
+      border-radius: 1rem;
+      padding: 1.25rem 1.5rem;
+    }
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background-color: var(--accent-sage); color: #FFFFFF;
+      padding: 0.75rem 1.25rem; z-index: 50; font-weight: 600;
+      border-radius: 0 0 0.5rem 0;
+    }
+    .skip-link:focus { left: 0; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--accent-sage); outline-offset: 3px; border-radius: 0.25rem;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="border-b divider-terracotta bg-[#FAF8F5]">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
+      <a href="index.html" class="font-serif-editorial text-2xl sm:text-[1.75rem] font-medium tracking-tight text-[#1F2937] no-underline whitespace-nowrap">
+        Rowan Van Ness
+      </a>
+      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#2F5244] text-[#2F5244] font-semibold text-base">
+        Menu
+      </button>
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6 lg:gap-7 text-[1.05rem]">
+        <a href="index.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Home</a>
+        <a href="about.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">About</a>
+        <a href="uu-universe.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">In the UU Universe</a>
+        <a href="sermons.html" aria-current="page" class="font-semibold text-[#2F5244] underline decoration-2 underline-offset-8">Sermons</a>
+        <a href="ministry.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Ministry</a>
+        <a href="contact.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Contact</a>
+      </nav>
+    </div>
+    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#F7E8E3] px-5 py-4">
+      <ul class="flex flex-col gap-3 text-lg">
+        <li><a href="index.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Home</a></li>
+        <li><a href="about.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">About</a></li>
+        <li><a href="uu-universe.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">In the UU Universe</a></li>
+        <li><a href="sermons.html" aria-current="page" class="block py-1 font-semibold text-[#2F5244] underline underline-offset-4">Sermons</a></li>
+        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Ministry</a></li>
+        <li><a href="contact.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-5 sm:px-8 py-10 lg:py-12">
+    <header class="mb-10 pb-6 border-b divider-terracotta">
+      <h1 class="text-3xl sm:text-4xl lg:text-[2.65rem] font-medium mb-4">Sermons</h1>
+      <nav aria-label="Sermons page sections" class="flex flex-wrap gap-x-6 gap-y-2 text-base">
+        <a href="#worship-philosophy" class="link-sage font-medium">Worship Philosophy</a>
+        <a href="#featured-sermons" class="link-sage font-medium">Featured Sermons</a>
+      </nav>
+    </header>
+
+    <section id="worship-philosophy" aria-labelledby="worship-heading" class="pb-12 mb-12 border-b divider-terracotta">
+      <h2 id="worship-heading" class="text-2xl sm:text-3xl font-medium mb-6">Worship Philosophy</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div class="lg:col-span-7 prose-width space-y-6">
+          <div class="space-y-4">
+            <p>
+              I approach preaching with the goal of balancing comfort and challenge, considering the liturgical themes, time of year, and needs of the congregation and larger world. I have studied sensory-rich worship with Dr. Marcia McFee and think that many of the things that makes worship good for kids also makes it good for adults.
+            </p>
+            <p>
+              I like to think about the purpose of worship and how the form can support the purpose.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-medium mb-3">Working Notes</h3>
+            <ul class="list-disc pl-6 space-y-2.5">
+              <li>All people (not just kids) benefit from multisensory worship—people learn and take in information in different ways (and engaging various senses helps us feel more alive)</li>
+              <li>Love when there’s capacity to engage music, visual arts, and aspects of service in ways that engage Howard Gardner’s Theory of Multiple Intelligences</li>
+              <li>Love opportunities to collaborate with music and RE in worship creation</li>
+              <li>Partnering with Lay Leaders allows us to bring forward a multiplicity of theologies and religious practices</li>
+              <li>Who is in front of the room matters—ideal to represent the full diversity of the congregation, including diverse ages, theologies, races, etc.</li>
+              <li>Goal is not to make everyone comfortable in every service but to have some services each year that work well for each person and some services each year that will feel like a stretch.</li>
+              <li>I try to balance thinking about the course of the liturgical year (e.g. making space for grief/remembrance in the fall and emergence in the spring) as well as being responsive to what emerges in the life of the congregation, local community, and world throughout the year</li>
+            </ul>
+          </div>
+
+          <div class="placeholder-box">
+            <p class="text-sm font-semibold uppercase tracking-wide text-[#2F5244] mb-2">
+              Placeholder — Worship Philosophy Introduction
+            </p>
+            <p class="mb-3">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="text-base font-medium text-[#1F2937]">
+              [Rowan to refine introductory worship philosophy prose]
+            </p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <figure class="w-full max-w-sm">
+            <div class="arch-window aspect-[4/5]">
+              <img
+                src="images/worship/In Pulpit at FUUSB.-Karen installation.JPG"
+                alt="Rev. Rowan Van Ness in the pulpit at First UU Society of Burlington"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              >
+              <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center text-sm text-[#1F2937]">
+                <span class="font-semibold mb-1">Worship folder</span>
+                <span>In Pulpit at FUUSB.-Karen installation.JPG<br>(or FUUSB pulpit.JPG)</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured-sermons" aria-labelledby="sermons-list-heading">
+      <h2 id="sermons-list-heading" class="text-2xl sm:text-3xl font-medium mb-8">Featured Sermons</h2>
+
+      <div class="space-y-8">
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/cNGunPuRkOk?start=3620"
+                  title="Faith In Action — Keene UU Church, March 23, 2025"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">Faith In Action</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                Keene UU Church, Keene, NH &middot; March 23, 2025
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 1:00:20 (related story begins at 57:15)
+              </p>
+              <p>
+                This service explores the variety of ways people can join in social justice, from direct service to direct action, as well as the power of faith-based action, in preparation for the Monadnock Interfaith Project’s listening circles after the service.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/AIlFjroGXvM?start=2820"
+                  title="The Power of the People — First UU Society of Burlington, February 2, 2025"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">The Power of the People</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                First UU Society of Burlington, Burlington, VT &middot; February 2, 2025
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 47:00
+              </p>
+              <p>
+                This sermon is part UU civics class, part hope for troubled times, and partly a request to participate in my ordination.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/NLWdO9FKWG0?start=2686"
+                  title="Honoring Grief — Keene UU Church, October 19, 2025"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">Honoring Grief</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                Keene UU Church, Keene, NH &middot; October 19, 2025
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 44:46
+              </p>
+              <p>
+                This sermon explores the changing seasons and the universality of engaging with grief and loss across religious traditions around the world as the seasons change.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/MvUb2ATS8Uw?start=1592"
+                  title="Intersections and Interdependence — First UU Society of Burlington, January 2, 2022"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">Intersections and Interdependence</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                First UU Society of Burlington, Burlington, VT &middot; January 2, 2022
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 26:32 (continues at 40:32)
+              </p>
+              <p>
+                This sermon touches on disability and race and working with our biases. A video bifurcates the sermon, of which only a portion was meant to be shown. The sermon won the 2021 EqUUal Access Sermon Contest, and the full text can also be found here: <a href="https://www.equualaccess.org/wp-content/uploads/2019/10/Intersections-Interdependence.pdf" target="_blank" rel="noopener noreferrer" class="link-sage break-words">https://www.equualaccess.org/wp-content/uploads/2019/10/Intersections-Interdependence.pdf</a>.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/bNPXKelhPWc?start=2018"
+                  title="Radical Welcome — First UU Society of Burlington, November 28, 2021"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">Radical Welcome</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                First UU Society of Burlington, Burlington, VT &middot; November 28, 2021
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 33:38
+              </p>
+              <p>
+                This service explores the discomfort of our predisposition to bias through story and questions, explicitly looking into how this congregation might respond to the rise in drug use and homeless on the meetinghouse grounds. This service led to the start of a Radical Welcoming group focused on how the congregation engages with guests on their property and a Sunday Morning Breakfast for the community. I’d encourage also listening to the reflection by Worship Associate Geoff Duke.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/IHqwFoTNpPo?start=1490"
+                  title="Passover: Finding Joy in the Same Old Story — Unitarian Church of Montpelier, April 2, 2023"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">Passover: Finding Joy in the Same Old Story</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                Unitarian Church of Montpelier, Montpelier, VT &middot; April 2, 2023
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 24:50
+              </p>
+              <p>
+                This sermon reflects on three different readings/stories of Passover, drawing from my studies and experience in Jewish community.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/Xc-FRCtRg-k?start=1835"
+                  title="And We Keep On Going — First UU Society of Burlington, January 30, 2022"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">And We Keep On Going</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                First UU Society of Burlington, Burlington, VT &middot; January 30, 2022
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 30:35
+              </p>
+              <div class="bg-[#FAF8F5] border border-dashed border-[#C46856] rounded-xl p-4">
+                <p class="mb-2">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+                <p class="text-base font-medium text-[#1F2937]">
+                  [Rowan to write sermon description]
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="surface-card rounded-2xl p-6 sm:p-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+            <div class="lg:col-span-6">
+              <div class="aspect-video w-full rounded-xl overflow-hidden bg-[#1F2937]">
+                <iframe
+                  class="w-full h-full"
+                  src="https://www.youtube-nocookie.com/embed/j60yAoQ3VUg?start=1712"
+                  title="What Can History Teach Us? — First UU Society of Burlington, July 10, 2022"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+            <div class="lg:col-span-6 prose-width">
+              <h3 class="text-2xl font-medium mb-1">What Can History Teach Us?</h3>
+              <p class="text-base font-medium text-[#2F5244] mb-3">
+                First UU Society of Burlington, Burlington, VT &middot; July 10, 2022
+              </p>
+              <p class="text-sm text-[#1F2937] mb-4">
+                Starts at 28:32
+              </p>
+              <div class="bg-[#FAF8F5] border border-dashed border-[#C46856] rounded-xl p-4">
+                <p class="mb-2">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+                <p class="text-base font-medium text-[#1F2937]">
+                  [Rowan to write sermon description]
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t divider-terracotta bg-[#FAF8F5] mt-auto">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-base">
+      <div>
+        <p class="font-serif-editorial text-lg font-medium">Rev. Rowan Van Ness (she/her/hers)</p>
+        <p class="text-[0.98rem]">
+          <a href="mailto:rvanness@uuma.org" class="link-sage font-medium">rvanness@uuma.org</a>
+        </p>
+      </div>
+      <nav aria-label="Footer navigation" class="flex flex-wrap gap-x-5 gap-y-2 text-[0.98rem]">
+        <a href="index.html" class="link-sage">Home</a>
+        <a href="about.html" class="link-sage">About</a>
+        <a href="uu-universe.html" class="link-sage">In the UU Universe</a>
+        <a href="sermons.html" class="link-sage">Sermons</a>
+        <a href="ministry.html" class="link-sage">Ministry</a>
+        <a href="contact.html" class="link-sage">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        menu.classList.toggle('hidden');
+      });
+    })();
+  </script>
+</body>
+</html>
