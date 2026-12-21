@@ -14,11 +14,11 @@
   <style>
     :root {
       --bg-ivory: #FAF8F5;
-      --surface-coral: #F7E8E3;
+      --surface-coral: #EFE8DF;
       --text-charcoal: #1F2937;
-      --accent-sage: #2F5244;
-      --accent-sage-hover: #223D32;
-      --border-terracotta: #C46856;
+      --accent-sage: #234236;
+      --accent-sage-hover: #183026;
+      --border-terracotta: #234236;
     }
 
     body {
@@ -39,9 +39,9 @@
     .prose-width { max-width: 65ch; }
     .surface-card {
       background-color: var(--surface-coral);
-      border: 1px solid rgba(196, 104, 86, 0.35);
+      border: 1px solid rgba(35, 66, 54, 0.35);
     }
-    .divider-terracotta { border-color: rgba(196, 104, 86, 0.45); }
+    .divider-terracotta { border-color: rgba(35, 66, 54, 0.45); }
     .link-sage {
       color: var(--accent-sage);
       text-decoration: underline;
@@ -54,7 +54,7 @@
       border-top-right-radius: 9999px;
       border-bottom-left-radius: 1rem;
       border-bottom-right-radius: 1rem;
-      border: 2px solid rgba(196, 104, 86, 0.55);
+      border: 2px solid rgba(35, 66, 54, 0.55);
       background-color: var(--surface-coral);
       overflow: hidden;
     }
@@ -79,31 +79,31 @@
 <body class="min-h-screen flex flex-col">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="border-b divider-terracotta bg-[#FAF8F5]">
+  <header class="sticky top-0 z-40 border-b divider-terracotta bg-[#FAF8F5]">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
       <a href="index.html" class="font-serif-editorial text-2xl sm:text-[1.75rem] font-medium tracking-tight text-[#1F2937] no-underline whitespace-nowrap">
         Rowan Van Ness
       </a>
-      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#2F5244] text-[#2F5244] font-semibold text-base">
+      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#234236] text-[#234236] font-semibold text-base">
         Menu
       </button>
-      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6 lg:gap-7 text-[1.05rem]">
-        <a href="index.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Home</a>
-        <a href="about.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">About</a>
-        <a href="uu-universe.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">In the UU Universe</a>
-        <a href="sermons.html" aria-current="page" class="font-semibold text-[#2F5244] underline decoration-2 underline-offset-8">Sermons</a>
-        <a href="ministry.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Ministry</a>
-        <a href="contact.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Contact</a>
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-5 lg:gap-6 text-[1.02rem]">
+        <a href="index.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Home</a>
+        <a href="about.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">About Me</a>
+        <a href="ministry.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">My Ministry</a>
+        <a href="sermons.html" aria-current="page" class="font-semibold text-[#234236] underline decoration-2 underline-offset-8">Sermons</a>
+        <a href="uu-universe.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">In the UU Universe</a>
+        <a href="testimonials.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Testimonials</a>
       </nav>
     </div>
-    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#F7E8E3] px-5 py-4">
+    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#EFE8DF] px-5 py-4">
       <ul class="flex flex-col gap-3 text-lg">
-        <li><a href="index.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Home</a></li>
-        <li><a href="about.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">About</a></li>
-        <li><a href="uu-universe.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">In the UU Universe</a></li>
-        <li><a href="sermons.html" aria-current="page" class="block py-1 font-semibold text-[#2F5244] underline underline-offset-4">Sermons</a></li>
-        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Ministry</a></li>
-        <li><a href="contact.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Contact</a></li>
+        <li><a href="index.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Home</a></li>
+        <li><a href="about.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">About Me</a></li>
+        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">My Ministry</a></li>
+        <li><a href="sermons.html" aria-current="page" class="block py-1 font-semibold text-[#234236] underline underline-offset-4">Sermons</a></li>
+        <li><a href="uu-universe.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">In the UU Universe</a></li>
+        <li><a href="testimonials.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Testimonials</a></li>
       </ul>
     </nav>
   </header>
@@ -117,7 +117,7 @@
       </nav>
     </header>
 
-    <section id="worship-philosophy" aria-labelledby="worship-heading" class="pb-12 mb-12 border-b divider-terracotta">
+    <section id="worship-philosophy" class="scroll-mt-24" aria-labelledby="worship-heading" class="scroll-mt-24 pb-12 mb-12 border-b divider-terracotta">
       <h2 id="worship-heading" class="text-2xl sm:text-3xl font-medium mb-6">Worship Philosophy</h2>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
@@ -145,7 +145,7 @@
           </div>
 
           <div class="placeholder-box">
-            <p class="text-sm font-semibold uppercase tracking-wide text-[#2F5244] mb-2">
+            <p class="text-sm font-semibold uppercase tracking-wide text-[#234236] mb-2">
               Placeholder — Worship Philosophy Introduction
             </p>
             <p class="mb-3">
@@ -176,7 +176,7 @@
       </div>
     </section>
 
-    <section id="featured-sermons" aria-labelledby="sermons-list-heading">
+    <section id="featured-sermons" class="scroll-mt-24" aria-labelledby="sermons-list-heading">
       <h2 id="sermons-list-heading" class="text-2xl sm:text-3xl font-medium mb-8">Featured Sermons</h2>
 
       <div class="space-y-8">
@@ -197,7 +197,7 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">Faith In Action</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 Keene UU Church, Keene, NH &middot; March 23, 2025
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
@@ -227,7 +227,7 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">The Power of the People</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 First UU Society of Burlington, Burlington, VT &middot; February 2, 2025
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
@@ -257,7 +257,7 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">Honoring Grief</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 Keene UU Church, Keene, NH &middot; October 19, 2025
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
@@ -287,7 +287,7 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">Intersections and Interdependence</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 First UU Society of Burlington, Burlington, VT &middot; January 2, 2022
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
@@ -317,7 +317,7 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">Radical Welcome</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 First UU Society of Burlington, Burlington, VT &middot; November 28, 2021
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
@@ -347,7 +347,7 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">Passover: Finding Joy in the Same Old Story</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 Unitarian Church of Montpelier, Montpelier, VT &middot; April 2, 2023
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
@@ -377,13 +377,13 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">And We Keep On Going</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 First UU Society of Burlington, Burlington, VT &middot; January 30, 2022
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
                 Starts at 30:35
               </p>
-              <div class="bg-[#FAF8F5] border border-dashed border-[#C46856] rounded-xl p-4">
+              <div class="bg-[#FAF8F5] border border-dashed border-[#234236] rounded-xl p-4">
                 <p class="mb-2">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                 </p>
@@ -412,13 +412,13 @@
             </div>
             <div class="lg:col-span-6 prose-width">
               <h3 class="text-2xl font-medium mb-1">What Can History Teach Us?</h3>
-              <p class="text-base font-medium text-[#2F5244] mb-3">
+              <p class="text-base font-medium text-[#234236] mb-3">
                 First UU Society of Burlington, Burlington, VT &middot; July 10, 2022
               </p>
               <p class="text-sm text-[#1F2937] mb-4">
                 Starts at 28:32
               </p>
-              <div class="bg-[#FAF8F5] border border-dashed border-[#C46856] rounded-xl p-4">
+              <div class="bg-[#FAF8F5] border border-dashed border-[#234236] rounded-xl p-4">
                 <p class="mb-2">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                 </p>
@@ -443,11 +443,11 @@
       </div>
       <nav aria-label="Footer navigation" class="flex flex-wrap gap-x-5 gap-y-2 text-[0.98rem]">
         <a href="index.html" class="link-sage">Home</a>
-        <a href="about.html" class="link-sage">About</a>
-        <a href="uu-universe.html" class="link-sage">In the UU Universe</a>
+        <a href="about.html" class="link-sage">About Me</a>
+        <a href="ministry.html" class="link-sage">My Ministry</a>
         <a href="sermons.html" class="link-sage">Sermons</a>
-        <a href="ministry.html" class="link-sage">Ministry</a>
-        <a href="contact.html" class="link-sage">Contact</a>
+        <a href="uu-universe.html" class="link-sage">In the UU Universe</a>
+        <a href="testimonials.html" class="link-sage">Testimonials</a>
       </nav>
     </div>
   </footer>

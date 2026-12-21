@@ -14,11 +14,11 @@
   <style>
     :root {
       --bg-ivory: #FAF8F5;
-      --surface-coral: #F7E8E3;
+      --surface-coral: #EFE8DF;
       --text-charcoal: #1F2937;
-      --accent-sage: #2F5244;
-      --accent-sage-hover: #223D32;
-      --border-terracotta: #C46856;
+      --accent-sage: #234236;
+      --accent-sage-hover: #183026;
+      --border-terracotta: #234236;
     }
 
     body {
@@ -37,7 +37,7 @@
     }
 
     .prose-width { max-width: 65ch; }
-    .divider-terracotta { border-color: rgba(196, 104, 86, 0.45); }
+    .divider-terracotta { border-color: rgba(35, 66, 54, 0.45); }
     .link-sage {
       color: var(--accent-sage);
       text-decoration: underline;
@@ -66,31 +66,31 @@
 <body class="min-h-screen flex flex-col">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="border-b divider-terracotta bg-[#FAF8F5]">
+  <header class="sticky top-0 z-40 border-b divider-terracotta bg-[#FAF8F5]">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
       <a href="index.html" class="font-serif-editorial text-2xl sm:text-[1.75rem] font-medium tracking-tight text-[#1F2937] no-underline whitespace-nowrap">
         Rowan Van Ness
       </a>
-      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#2F5244] text-[#2F5244] font-semibold text-base">
+      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#234236] text-[#234236] font-semibold text-base">
         Menu
       </button>
-      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6 lg:gap-7 text-[1.05rem]">
-        <a href="index.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Home</a>
-        <a href="about.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">About</a>
-        <a href="uu-universe.html" aria-current="page" class="font-semibold text-[#2F5244] underline decoration-2 underline-offset-8">In the UU Universe</a>
-        <a href="sermons.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Sermons</a>
-        <a href="ministry.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Ministry</a>
-        <a href="contact.html" class="font-medium text-[#1F2937] hover:text-[#2F5244] no-underline">Contact</a>
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-5 lg:gap-6 text-[1.02rem]">
+        <a href="index.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Home</a>
+        <a href="about.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">About Me</a>
+        <a href="ministry.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">My Ministry</a>
+        <a href="sermons.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Sermons</a>
+        <a href="uu-universe.html" aria-current="page" class="font-semibold text-[#234236] underline decoration-2 underline-offset-8">In the UU Universe</a>
+        <a href="testimonials.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Testimonials</a>
       </nav>
     </div>
-    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#F7E8E3] px-5 py-4">
+    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#EFE8DF] px-5 py-4">
       <ul class="flex flex-col gap-3 text-lg">
-        <li><a href="index.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Home</a></li>
-        <li><a href="about.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">About</a></li>
-        <li><a href="uu-universe.html" aria-current="page" class="block py-1 font-semibold text-[#2F5244] underline underline-offset-4">In the UU Universe</a></li>
-        <li><a href="sermons.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Sermons</a></li>
-        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Ministry</a></li>
-        <li><a href="contact.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#2F5244]">Contact</a></li>
+        <li><a href="index.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Home</a></li>
+        <li><a href="about.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">About Me</a></li>
+        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">My Ministry</a></li>
+        <li><a href="sermons.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Sermons</a></li>
+        <li><a href="uu-universe.html" aria-current="page" class="block py-1 font-semibold text-[#234236] underline underline-offset-4">In the UU Universe</a></li>
+        <li><a href="testimonials.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Testimonials</a></li>
       </ul>
     </nav>
   </header>
@@ -105,12 +105,12 @@
       </nav>
     </header>
 
-    <section id="lucy-stone" aria-labelledby="lucy-stone-heading" class="pb-12 mb-12 border-b divider-terracotta">
+    <section id="lucy-stone" class="scroll-mt-24" aria-labelledby="lucy-stone-heading" class="scroll-mt-24 pb-12 mb-12 border-b divider-terracotta">
       <h2 id="lucy-stone-heading" class="text-2xl sm:text-3xl font-medium mb-6">Lucy Stone — Book Chapter</h2>
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
         <div class="lg:col-span-7 prose-width">
           <div class="placeholder-box">
-            <p class="text-sm font-semibold uppercase tracking-wide text-[#2F5244] mb-2">
+            <p class="text-sm font-semibold uppercase tracking-wide text-[#234236] mb-2">
               Placeholder — Lucy Stone Cooperative &amp; Published Book Chapter
             </p>
             <p class="mb-3">
@@ -122,7 +122,7 @@
           </div>
         </div>
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#C46856]/45 bg-[#F7E8E3]">
+          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#234236]/45 bg-[#EFE8DF]">
             <div>
               <img
                 src="images/uu-universe/Lucy Stone with former UU president Peter Morelis.JPG"
@@ -140,12 +140,12 @@
       </div>
     </section>
 
-    <section id="dc-social-justice" aria-labelledby="dc-justice-heading" class="pb-12 mb-12 border-b divider-terracotta">
+    <section id="dc-social-justice" class="scroll-mt-24" aria-labelledby="dc-justice-heading" class="scroll-mt-24 pb-12 mb-12 border-b divider-terracotta">
       <h2 id="dc-justice-heading" class="text-2xl sm:text-3xl font-medium mb-6">DC Social Justice</h2>
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
         <div class="lg:col-span-7 prose-width">
           <div class="placeholder-box">
-            <p class="text-sm font-semibold uppercase tracking-wide text-[#2F5244] mb-2">
+            <p class="text-sm font-semibold uppercase tracking-wide text-[#234236] mb-2">
               Placeholder — Washington, DC Faith-Based Advocacy &amp; Organizing
             </p>
             <p class="mb-3">
@@ -157,7 +157,7 @@
           </div>
         </div>
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#C46856]/45 bg-[#F7E8E3]">
+          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#234236]/45 bg-[#EFE8DF]">
             <div>
               <img
                 src="images/uu-universe/Imigration justice rally in DC.JPG"
@@ -175,7 +175,7 @@
       </div>
     </section>
 
-    <section id="roles-congregations" aria-labelledby="roles-heading">
+    <section id="roles-congregations" class="scroll-mt-24" aria-labelledby="roles-heading">
       <h2 id="roles-heading" class="text-2xl sm:text-3xl font-medium mb-6">Ministry Across Roles &amp; Congregation Sizes</h2>
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
         <div class="lg:col-span-7 prose-width space-y-5">
@@ -187,7 +187,7 @@
           </p>
 
           <div class="placeholder-box mt-6">
-            <p class="text-sm font-semibold uppercase tracking-wide text-[#2F5244] mb-2">
+            <p class="text-sm font-semibold uppercase tracking-wide text-[#234236] mb-2">
               Placeholder — Serving Across Ministerial Roles &amp; Congregation Sizes
             </p>
             <p class="mb-3">
@@ -199,7 +199,7 @@
           </div>
         </div>
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#C46856]/45 bg-[#F7E8E3]">
+          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#234236]/45 bg-[#EFE8DF]">
             <div>
               <img
                 src="images/uu-universe/Rowan, Health and Matt.JPG"
@@ -228,11 +228,11 @@
       </div>
       <nav aria-label="Footer navigation" class="flex flex-wrap gap-x-5 gap-y-2 text-[0.98rem]">
         <a href="index.html" class="link-sage">Home</a>
-        <a href="about.html" class="link-sage">About</a>
-        <a href="uu-universe.html" class="link-sage">In the UU Universe</a>
+        <a href="about.html" class="link-sage">About Me</a>
+        <a href="ministry.html" class="link-sage">My Ministry</a>
         <a href="sermons.html" class="link-sage">Sermons</a>
-        <a href="ministry.html" class="link-sage">Ministry</a>
-        <a href="contact.html" class="link-sage">Contact</a>
+        <a href="uu-universe.html" class="link-sage">In the UU Universe</a>
+        <a href="testimonials.html" class="link-sage">Testimonials</a>
       </nav>
     </div>
   </footer>
