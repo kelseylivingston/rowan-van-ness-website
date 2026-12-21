@@ -60,14 +60,23 @@
       --accent: #234236;
     }
 
-    /* Option 4: Dark Green + Warm Tan / Sand */
+    /* Option 4: Dark Green + Warm Tan + Warm Yellow-Ochre Accent */
     body[data-option="4"] {
       --intro-bg: #234236;
-      --intro-border: #B8A58E;
+      --intro-border: #DFB474;
       --strip-bg: #EFE5D8;
       --card-bg: #FAF8F4;
-      --card-border: rgba(35, 66, 54, 0.22);
+      --card-border: rgba(223, 180, 116, 0.7);
       --accent: #234236;
+    }
+    body[data-option="4"] .portrait-frame {
+      border-width: 3px;
+    }
+    body[data-option="4"] .preview-card {
+      border-top: 4px solid #DFB474;
+    }
+    body[data-option="4"] .site-header {
+      border-bottom: 2px solid #DFB474;
     }
 
     /* Option 5: Coastal Teal Top Strip + Warm Tan Lower Strip + Lighter Cards */
@@ -368,7 +377,7 @@
         '1': 'Dark Green strip + Light Blue lower band + Ivory cards',
         '2': 'Dark Green strip + Soft Periwinkle lower band + Ivory cards',
         '3': 'Dark Green strip + Soft Lavender lower band + Ivory cards',
-        '4': 'Dark Green strip + Warm Tan lower band + Cream cards',
+        '4': 'Dark Green strip + Warm Tan lower band + Warm Yellow (#DFB474) accents',
         '5': 'Coastal Teal strip + Warm Tan lower band + Cream cards'
       };
 
