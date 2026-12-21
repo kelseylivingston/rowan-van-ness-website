@@ -14,11 +14,12 @@
   <style>
     :root {
       --bg-ivory: #FAF8F5;
-      --surface-coral: #EFE8DF;
+      --surface-tan: #EFE5D8;
+      --card-cream: #FAF8F4;
       --text-charcoal: #1F2937;
       --accent-sage: #234236;
       --accent-sage-hover: #183026;
-      --border-terracotta: #234236;
+      --accent-yellow: #DFB474;
     }
 
     body {
@@ -33,15 +34,44 @@
 
     h1, h2, h3, .font-serif-editorial {
       font-family: 'Newsreader', Georgia, serif;
+    }
+
+    h2, h3 {
       color: var(--text-charcoal);
     }
 
-    .prose-width { max-width: 65ch; }
-    .surface-card {
-      background-color: var(--surface-coral);
-      border: 1px solid rgba(35, 66, 54, 0.35);
+    .banner-strip {
+      background-color: var(--accent-sage);
+      color: #FAF6F0;
+      border-bottom: 2px solid var(--accent-yellow);
     }
-    .divider-terracotta { border-color: rgba(35, 66, 54, 0.45); }
+
+    .banner-heading {
+      color: #FAF6F0;
+    }
+
+    .banner-link {
+      color: #FAF6F0;
+      text-decoration: underline;
+      text-decoration-color: var(--accent-yellow);
+      text-underline-offset: 0.25em;
+      text-decoration-thickness: 2px;
+    }
+    .banner-link:hover {
+      color: #FFFFFF;
+      text-decoration-thickness: 3px;
+    }
+
+    .prose-width { max-width: 65ch; }
+
+    .surface-card {
+      background-color: var(--surface-tan);
+      border: 1px solid rgba(223, 180, 116, 0.85);
+      border-top: 4px solid var(--accent-yellow);
+    }
+
+    .divider-terracotta { border-color: rgba(223, 180, 116, 0.85); }
+
     .link-sage {
       color: var(--accent-sage);
       text-decoration: underline;
@@ -49,12 +79,24 @@
       text-decoration-thickness: 1.5px;
     }
     .link-sage:hover { color: var(--accent-sage-hover); text-decoration-thickness: 2px; }
+
+    .arch-window {
+      border-top-left-radius: 9999px;
+      border-top-right-radius: 9999px;
+      border-bottom-left-radius: 1rem;
+      border-bottom-right-radius: 1rem;
+      border: 3px solid var(--accent-yellow);
+      background-color: var(--surface-tan);
+      overflow: hidden;
+    }
+
     .placeholder-box {
-      background-color: var(--surface-coral);
-      border: 1.5px dashed var(--border-terracotta);
+      background-color: var(--surface-tan);
+      border: 2px dashed var(--accent-yellow);
       border-radius: 1rem;
       padding: 1.25rem 1.5rem;
     }
+
     .skip-link {
       position: absolute; left: -9999px; top: 0;
       background-color: var(--accent-sage); color: #FFFFFF;
@@ -70,7 +112,7 @@
 <body class="min-h-screen flex flex-col">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="sticky top-0 z-40 border-b divider-terracotta bg-[#FAF8F5]">
+  <header class="sticky top-0 z-40 border-b-2 border-[#DFB474] bg-[#FAF8F5]">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
       <a href="index.html" class="font-serif-editorial text-2xl sm:text-[1.75rem] font-medium tracking-tight text-[#1F2937] no-underline whitespace-nowrap">
         Rowan Van Ness
@@ -81,17 +123,17 @@
       <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-5 lg:gap-6 text-[1.02rem]">
         <a href="index.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Home</a>
         <a href="about.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">About Me</a>
-        <a href="ministry.html" aria-current="page" class="font-semibold text-[#234236] underline decoration-2 underline-offset-8">My Ministry</a>
+        <a href="ministry.html" aria-current="page" class="font-semibold text-[#234236] underline decoration-2 decoration-[#DFB474] underline-offset-8">My Ministry</a>
         <a href="sermons.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Sermons</a>
         <a href="uu-universe.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">In the UU Universe</a>
         <a href="testimonials.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Testimonials</a>
       </nav>
     </div>
-    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#EFE8DF] px-5 py-4">
+    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t border-[#DFB474] bg-[#EFE5D8] px-5 py-4">
       <ul class="flex flex-col gap-3 text-lg">
         <li><a href="index.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Home</a></li>
         <li><a href="about.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">About Me</a></li>
-        <li><a href="ministry.html" aria-current="page" class="block py-1 font-semibold text-[#234236] underline underline-offset-4">My Ministry</a></li>
+        <li><a href="ministry.html" aria-current="page" class="block py-1 font-semibold text-[#234236] underline decoration-2 decoration-[#DFB474] underline-offset-4">My Ministry</a></li>
         <li><a href="sermons.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Sermons</a></li>
         <li><a href="uu-universe.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">In the UU Universe</a></li>
         <li><a href="testimonials.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Testimonials</a></li>
@@ -99,16 +141,19 @@
     </nav>
   </header>
 
-  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-5 sm:px-8 py-10 lg:py-12">
-    <header class="mb-10 pb-6 border-b divider-terracotta">
-      <h1 class="text-3xl sm:text-4xl lg:text-[2.65rem] font-medium mb-4">My Ministry</h1>
+  <main id="main-content" class="flex-1">
+    <section class="banner-strip py-8 lg:py-10">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <h1 class="banner-heading text-3xl sm:text-4xl lg:text-[2.65rem] font-medium mb-4">My Ministry</h1>
       <nav aria-label="Ministry page sections" class="flex flex-wrap gap-x-6 gap-y-2 text-base">
-        <a href="#faith-development" class="link-sage font-medium">Faith Development</a>
-        <a href="#pastoral-care" class="link-sage font-medium">Pastoral Care</a>
-        <a href="#rites-of-passage" class="link-sage font-medium">Rites of Passage</a>
-        <a href="#leadership" class="link-sage font-medium">Leadership</a>
+        <a href="#faith-development" class="banner-link font-medium">Faith Development</a>
+        <a href="#pastoral-care" class="banner-link font-medium">Pastoral Care</a>
+        <a href="#rites-of-passage" class="banner-link font-medium">Rites of Passage</a>
+        <a href="#leadership" class="banner-link font-medium">Leadership</a>
       </nav>
-    </header>
+    </div>
+    </section>
+    <div class="max-w-6xl w-full mx-auto px-5 sm:px-8 py-10 lg:py-12">
 
     <section id="faith-development" class="scroll-mt-24" aria-labelledby="faith-dev-heading" class="scroll-mt-24 pb-12 mb-12 border-b divider-terracotta">
       <h2 id="faith-dev-heading" class="text-2xl sm:text-3xl font-medium mb-6">Faith Development</h2>
@@ -144,7 +189,7 @@
         </div>
 
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#234236]/45 bg-[#EFE8DF]">
+          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-2 border-[#DFB474] bg-[#EFE5D8]">
             <div>
               <img
                 src="images/faith-development/KUUC time for all ages.jpg"
@@ -199,7 +244,7 @@
         </div>
 
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#234236]/45 bg-[#EFE8DF]">
+          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-2 border-[#DFB474] bg-[#EFE5D8]">
             <div>
               <img
                 src="images/pastoral-care/talking to someone.JPG"
@@ -247,7 +292,7 @@
         </div>
 
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#234236]/45 bg-[#EFE8DF]">
+          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-2 border-[#DFB474] bg-[#EFE5D8]">
             <div>
               <img
                 src="images/rites-of-passage/Baby Blessings & Dedications.png"
@@ -304,7 +349,7 @@
         </div>
 
         <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-[#234236]/45 bg-[#EFE8DF]">
+          <figure class="w-fit max-w-full rounded-2xl overflow-hidden border border-2 border-[#DFB474] bg-[#EFE5D8]">
             <div>
               <img
                 src="images/leadership/keene UU sign.jpeg"
@@ -321,9 +366,10 @@
         </div>
       </div>
     </section>
+    </div>
   </main>
 
-  <footer class="border-t divider-terracotta bg-[#FAF8F5] mt-auto">
+  <footer class="border-t-2 border-[#DFB474] bg-[#FAF8F5] mt-auto">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-base">
       <div>
         <p class="font-serif-editorial text-lg font-medium">Rev. Rowan Van Ness (she/her/hers)</p>

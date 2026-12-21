@@ -14,80 +14,16 @@
   <style>
     :root {
       --page-bg: #FAF8F5;
-      --header-bg: #FAF8F5;
       --intro-bg: #234236;
       --intro-text: #FAF6F0;
       --intro-sub: #EAE2D6;
       --intro-box-bg: #FAF6F0;
       --intro-box-text: #1F2937;
-      --intro-border: #8BA6C1;
-      --strip-bg: #DDE9F2;
-      --card-bg: #FCFBF8;
-      --card-text: #1F2937;
-      --card-border: rgba(35, 66, 54, 0.22);
-      --accent: #234236;
-      --accent-text: #FFFFFF;
-      --divider: rgba(35, 66, 54, 0.22);
-    }
-
-    /* Option 1: Dark Green + Soft Light Blue */
-    body[data-option="1"] {
-      --intro-bg: #234236;
-      --intro-border: #8BA6C1;
-      --strip-bg: #DDE9F2;
-      --card-bg: #FCFBF8;
-      --card-border: rgba(35, 66, 54, 0.22);
-      --accent: #234236;
-    }
-
-    /* Option 2: Dark Green + Soft Periwinkle */
-    body[data-option="2"] {
-      --intro-bg: #234236;
-      --intro-border: #8B92C4;
-      --strip-bg: #E3E5F5;
-      --card-bg: #FCFBF8;
-      --card-border: rgba(35, 66, 54, 0.22);
-      --accent: #234236;
-    }
-
-    /* Option 3: Dark Green + Soft Lavender */
-    body[data-option="3"] {
-      --intro-bg: #234236;
-      --intro-border: #A08EBA;
-      --strip-bg: #EAE4F3;
-      --card-bg: #FCFBF8;
-      --card-border: rgba(35, 66, 54, 0.22);
-      --accent: #234236;
-    }
-
-    /* Option 4: Dark Green + Warm Tan + Warm Yellow-Ochre Accent */
-    body[data-option="4"] {
-      --intro-bg: #234236;
-      --intro-border: #DFB474;
+      --accent-yellow: #DFB474;
       --strip-bg: #EFE5D8;
       --card-bg: #FAF8F4;
-      --card-border: rgba(223, 180, 116, 0.7);
-      --accent: #234236;
-    }
-    body[data-option="4"] .portrait-frame {
-      border-width: 3px;
-    }
-    body[data-option="4"] .preview-card {
-      border-top: 4px solid #DFB474;
-    }
-    body[data-option="4"] .site-header {
-      border-bottom: 2px solid #DFB474;
-    }
-
-    /* Option 5: Coastal Teal Top Strip + Warm Tan Lower Strip + Lighter Cards */
-    body[data-option="5"] {
-      --intro-bg: #1B4B52;
-      --intro-border: #9FC2C5;
-      --strip-bg: #EFE5D8;
-      --card-bg: #FAF8F4;
-      --card-border: rgba(27, 75, 82, 0.24);
-      --accent: #1B4B52;
-      --divider: rgba(27, 75, 82, 0.24);
+      --accent-sage: #234236;
+      --accent-sage-hover: #183026;
     }
 
     body {
@@ -106,23 +42,15 @@
 
     .prose-width { max-width: 65ch; }
 
-    .site-header, .site-footer {
-      background-color: var(--header-bg);
-      border-color: var(--divider);
-    }
-
-    .nav-active {
-      color: var(--accent);
-      text-decoration: underline;
-      text-decoration-thickness: 2px;
-      text-underline-offset: 0.4em;
-    }
-
-    .link-accent {
-      color: var(--accent);
+    .link-sage {
+      color: var(--accent-sage);
       text-decoration: underline;
       text-underline-offset: 0.22em;
       text-decoration-thickness: 1.5px;
+    }
+    .link-sage:hover {
+      color: var(--accent-sage-hover);
+      text-decoration-thickness: 2px;
     }
 
     .intro-band {
@@ -130,20 +58,17 @@
       color: var(--intro-text);
     }
 
-    .intro-heading { color: var(--intro-text); }
-    .intro-sub { color: var(--intro-sub); }
     .intro-placeholder {
       background-color: var(--intro-box-bg);
       color: var(--intro-box-text);
-      border: 1.5px dashed var(--intro-border);
+      border: 1.5px dashed var(--accent-yellow);
       border-radius: 1rem;
       padding: 1.25rem 1.5rem;
     }
-    .intro-placeholder-label { color: var(--accent); }
 
     .portrait-frame {
       overflow: hidden;
-      border: 2px solid var(--intro-border);
+      border: 3px solid var(--accent-yellow);
       background-color: var(--intro-box-bg);
       border-top-left-radius: 9999px;
       border-top-right-radius: 9999px;
@@ -152,27 +77,13 @@
     }
 
     .strip-band { background-color: var(--strip-bg); }
+
     .preview-card {
       background-color: var(--card-bg);
-      color: var(--card-text);
-      border: 1px solid var(--card-border);
-      border-radius: 1rem;
-    }
-
-    .opt-btn {
-      border: 1.5px solid #1F2937;
-      background-color: #FFFFFF;
       color: #1F2937;
-      border-radius: 9999px;
-      padding: 0.35rem 0.9rem;
-      font-size: 0.95rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .opt-btn[aria-pressed="true"] {
-      background-color: var(--accent);
-      border-color: var(--accent);
-      color: var(--accent-text);
+      border: 1px solid rgba(223, 180, 116, 0.7);
+      border-top: 4px solid var(--accent-yellow);
+      border-radius: 1rem;
     }
 
     .skip-link {
@@ -183,55 +94,41 @@
     }
     .skip-link:focus { left: 0; }
     a:focus-visible, button:focus-visible {
-      outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 0.25rem;
+      outline: 3px solid var(--accent-sage); outline-offset: 3px; border-radius: 0.25rem;
     }
   </style>
 </head>
-<body data-option="1" class="min-h-screen flex flex-col">
+<body class="min-h-screen flex flex-col">
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header class="site-header sticky top-0 z-40 border-b">
+  <header class="sticky top-0 z-40 border-b-2 border-[#DFB474] bg-[#FAF8F5]">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
       <a href="index.html" class="font-serif-editorial text-2xl sm:text-[1.75rem] font-medium tracking-tight text-[#1F2937] no-underline whitespace-nowrap">
         Rowan Van Ness
       </a>
-      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#1F2937] text-[#1F2937] font-semibold text-base">
+      <button type="button" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu" class="md:hidden px-3.5 py-2 rounded-lg border border-[#234236] text-[#234236] font-semibold text-base">
         Menu
       </button>
       <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-5 lg:gap-6 text-[1.02rem]">
-        <a href="index.html" aria-current="page" class="font-semibold nav-active">Home</a>
-        <a href="about.html" class="font-medium text-[#1F2937] hover:underline no-underline">About Me</a>
-        <a href="ministry.html" class="font-medium text-[#1F2937] hover:underline no-underline">My Ministry</a>
-        <a href="sermons.html" class="font-medium text-[#1F2937] hover:underline no-underline">Sermons</a>
-        <a href="uu-universe.html" class="font-medium text-[#1F2937] hover:underline no-underline">In the UU Universe</a>
-        <a href="testimonials.html" class="font-medium text-[#1F2937] hover:underline no-underline">Testimonials</a>
+        <a href="index.html" aria-current="page" class="font-semibold text-[#234236] underline decoration-2 decoration-[#DFB474] underline-offset-8">Home</a>
+        <a href="about.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">About Me</a>
+        <a href="ministry.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">My Ministry</a>
+        <a href="sermons.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Sermons</a>
+        <a href="uu-universe.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">In the UU Universe</a>
+        <a href="testimonials.html" class="font-medium text-[#1F2937] hover:text-[#234236] no-underline">Testimonials</a>
       </nav>
     </div>
-    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t divider-terracotta bg-[#FAF8F5] px-5 py-4">
+    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t border-[#DFB474] bg-[#EFE5D8] px-5 py-4">
       <ul class="flex flex-col gap-3 text-lg">
-        <li><a href="index.html" aria-current="page" class="block py-1 font-semibold nav-active">Home</a></li>
-        <li><a href="about.html" class="block py-1 font-medium text-[#1F2937]">About Me</a></li>
-        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937]">My Ministry</a></li>
-        <li><a href="sermons.html" class="block py-1 font-medium text-[#1F2937]">Sermons</a></li>
-        <li><a href="uu-universe.html" class="block py-1 font-medium text-[#1F2937]">In the UU Universe</a></li>
-        <li><a href="testimonials.html" class="block py-1 font-medium text-[#1F2937]">Testimonials</a></li>
+        <li><a href="index.html" aria-current="page" class="block py-1 font-semibold text-[#234236] underline decoration-2 decoration-[#DFB474] underline-offset-4">Home</a></li>
+        <li><a href="about.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">About Me</a></li>
+        <li><a href="ministry.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">My Ministry</a></li>
+        <li><a href="sermons.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Sermons</a></li>
+        <li><a href="uu-universe.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">In the UU Universe</a></li>
+        <li><a href="testimonials.html" class="block py-1 font-medium text-[#1F2937] hover:text-[#234236]">Testimonials</a></li>
       </ul>
     </nav>
   </header>
-
-  <!-- Temporary Color Switcher Bar (Version 1 Layout) -->
-  <div role="region" aria-label="Temporary color options" class="border-b border-[#1F2937]/15 bg-[#FFFFFF]">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex flex-wrap items-center gap-2">
-        <button type="button" class="opt-btn" data-set-option="1" aria-pressed="true">Option 1</button>
-        <button type="button" class="opt-btn" data-set-option="2" aria-pressed="false">Option 2</button>
-        <button type="button" class="opt-btn" data-set-option="3" aria-pressed="false">Option 3</button>
-        <button type="button" class="opt-btn" data-set-option="4" aria-pressed="false">Option 4</button>
-        <button type="button" class="opt-btn" data-set-option="5" aria-pressed="false">Option 5</button>
-      </div>
-      <p id="option-summary" class="text-sm font-medium text-[#1F2937]"></p>
-    </div>
-  </div>
 
   <main id="main-content" class="flex-1">
     <!-- Intro Strip -->
@@ -239,15 +136,15 @@
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 items-center">
           <div class="md:col-span-7 prose-width">
-            <h1 id="welcome-heading" class="intro-heading text-3xl sm:text-4xl lg:text-[2.65rem] font-medium leading-tight mb-2">
+            <h1 id="welcome-heading" class="text-3xl sm:text-4xl lg:text-[2.65rem] font-medium leading-tight text-[#FAF6F0] mb-2">
               Rev. Rowan Van Ness
             </h1>
-            <p class="intro-sub text-base sm:text-lg mb-5">
+            <p class="text-base sm:text-lg text-[#EAE2D6] mb-5">
               Unitarian Universalist Minister (she/her/hers)
             </p>
 
             <div class="intro-placeholder">
-              <p class="intro-placeholder-label text-sm font-semibold uppercase tracking-wide mb-2">
+              <p class="text-sm font-semibold uppercase tracking-wide text-[#234236] mb-2">
                 Placeholder — Welcome &amp; Ministry Introduction
               </p>
               <p class="mb-3">
@@ -281,7 +178,7 @@
           <!-- Card 1: About Me -->
           <article class="preview-card p-5 flex flex-col justify-between">
             <div>
-              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#FAF8F5] border border-[#1F2937]/15 mb-4">
+              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#FAF8F5] border border-[#DFB474]/60 mb-4">
                 <img
                   src="images/about/professional family portiat.jpg"
                   alt="Family portrait of Rev. Rowan Van Ness, Caitlyn Tengwall, and their children"
@@ -293,7 +190,7 @@
                 Ministry background, ordination, and community leadership.
               </p>
             </div>
-            <a href="about.html" class="link-accent font-semibold inline-block">
+            <a href="about.html" class="link-sage font-semibold inline-block">
               Read About Me &rarr;
             </a>
           </article>
@@ -301,7 +198,7 @@
           <!-- Card 2: My Ministry -->
           <article class="preview-card p-5 flex flex-col justify-between">
             <div>
-              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#FAF8F5] border border-[#1F2937]/15 mb-4">
+              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#FAF8F5] border border-[#DFB474]/60 mb-4">
                 <img
                   src="images/pastoral-care/talking to someone.JPG"
                   alt="Rev. Rowan Van Ness in warm conversation with a congregant"
@@ -313,7 +210,7 @@
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. [Rowan to write 1-sentence blurb for My Ministry]
               </p>
             </div>
-            <a href="ministry.html" class="link-accent font-semibold inline-block">
+            <a href="ministry.html" class="link-sage font-semibold inline-block">
               Explore My Ministry &rarr;
             </a>
           </article>
@@ -321,7 +218,7 @@
           <!-- Card 3: Sermons -->
           <article class="preview-card p-5 flex flex-col justify-between">
             <div>
-              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#FAF8F5] border border-[#1F2937]/15 mb-4">
+              <div class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#FAF8F5] border border-[#DFB474]/60 mb-4">
                 <img
                   src="images/home/Close up at pulpit FUUSB.jpg"
                   alt="Rev. Rowan Van Ness preaching from the pulpit"
@@ -333,7 +230,7 @@
                 Video recordings and reflections from the pulpit.
               </p>
             </div>
-            <a href="sermons.html" class="link-accent font-semibold inline-block">
+            <a href="sermons.html" class="link-sage font-semibold inline-block">
               Watch Sermons &rarr;
             </a>
           </article>
@@ -342,21 +239,21 @@
     </section>
   </main>
 
-  <footer class="site-footer border-t mt-auto">
+  <footer class="border-t-2 border-[#DFB474] bg-[#FAF8F5] mt-auto">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-base">
       <div>
         <p class="font-serif-editorial text-lg font-medium">Rev. Rowan Van Ness (she/her/hers)</p>
         <p class="text-[0.98rem]">
-          <a href="mailto:rvanness@uuma.org" class="link-accent font-medium">rvanness@uuma.org</a>
+          <a href="mailto:rvanness@uuma.org" class="link-sage font-medium">rvanness@uuma.org</a>
         </p>
       </div>
       <nav aria-label="Footer navigation" class="flex flex-wrap gap-x-5 gap-y-2 text-[0.98rem]">
-        <a href="index.html" class="link-accent">Home</a>
-        <a href="about.html" class="link-accent">About Me</a>
-        <a href="ministry.html" class="link-accent">My Ministry</a>
-        <a href="sermons.html" class="link-accent">Sermons</a>
-        <a href="uu-universe.html" class="link-accent">In the UU Universe</a>
-        <a href="testimonials.html" class="link-accent">Testimonials</a>
+        <a href="index.html" class="link-sage">Home</a>
+        <a href="about.html" class="link-sage">About Me</a>
+        <a href="ministry.html" class="link-sage">My Ministry</a>
+        <a href="sermons.html" class="link-sage">Sermons</a>
+        <a href="uu-universe.html" class="link-sage">In the UU Universe</a>
+        <a href="testimonials.html" class="link-sage">Testimonials</a>
       </nav>
     </div>
   </footer>
@@ -365,45 +262,12 @@
     (function () {
       var btn = document.getElementById('mobile-menu-button');
       var menu = document.getElementById('mobile-menu');
-      if (btn && menu) {
-        btn.addEventListener('click', function () {
-          var expanded = btn.getAttribute('aria-expanded') === 'true';
-          btn.setAttribute('aria-expanded', String(!expanded));
-          menu.classList.toggle('hidden');
-        });
-      }
-
-      var labels = {
-        '1': 'Dark Green strip + Light Blue lower band + Ivory cards',
-        '2': 'Dark Green strip + Soft Periwinkle lower band + Ivory cards',
-        '3': 'Dark Green strip + Soft Lavender lower band + Ivory cards',
-        '4': 'Dark Green strip + Warm Tan lower band + Warm Yellow (#DFB474) accents',
-        '5': 'Coastal Teal strip + Warm Tan lower band + Cream cards'
-      };
-
-      var summaryEl = document.getElementById('option-summary');
-      var optionButtons = document.querySelectorAll('[data-set-option]');
-
-      function applyOption(opt) {
-        if (!labels[opt]) opt = '1';
-        document.body.setAttribute('data-option', opt);
-        if (summaryEl) summaryEl.textContent = labels[opt];
-        optionButtons.forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b.getAttribute('data-set-option') === opt));
-        });
-        if (window.location.hash !== '#option-' + opt) {
-          history.replaceState(null, '', '#option-' + opt);
-        }
-      }
-
-      optionButtons.forEach(function (b) {
-        b.addEventListener('click', function () {
-          applyOption(b.getAttribute('data-set-option'));
-        });
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        menu.classList.toggle('hidden');
       });
-
-      var hashMatch = window.location.hash.match(/^#option-([1-5])$/);
-      applyOption(hashMatch ? hashMatch[1] : '1');
     })();
   </script>
 </body>
